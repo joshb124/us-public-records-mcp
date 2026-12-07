@@ -1,0 +1,16 @@
+{
+  "name": "us-public-records-mcp",
+  "version": "0.1.0",
+  "description": "MCP server: 9 US public-records lead tools (FMCSA, contractor licenses, new LLCs, UCC liens, SEC Form D, entity search, real-estate and insurance licensees, new NPIs) run on your own Apify token.",
+  "mcpName": "io.github.joshb124/us-public-records-mcp",
+  "type": "module",
+  "bin": { "us-public-records-mcp": "src/index.js" },
+  "main": "src/server.js",
+  "files": ["src", "tools.json", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/*.test.js", "start": "node src/index.js" },
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "model-context-protocol", "apify", "open-data", "lead-generation", "public-records", "fmcsa", "sec-edgar", "npi", "ucc", "b2b"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/joshb124/us-public-records-mcp.git" },
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.20.0" }
+}

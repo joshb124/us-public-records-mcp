@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.joshb124/us-public-records-mcp",
+  "title": "US Public Records Lead Tools",
+  "description": "B2B trigger leads from official US open data: FMCSA, licenses, new LLCs, UCC, Form D, NPI.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/joshb124/us-public-records-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/joshb124/us-public-records-mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=tidy_pollock/fmcsa-carrier-triggers,tidy_pollock/contractor-license-triggers,tidy_pollock/us-new-business-filings,tidy_pollock/ucc-lien-filings-leads,tidy_pollock/sec-form-d-funding-leads,tidy_pollock/us-business-entity-search,tidy_pollock/real-estate-agent-leads,tidy_pollock/new-healthcare-provider-npi-leads,tidy_pollock/insurance-agent-license-leads",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
