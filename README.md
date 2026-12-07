@@ -49,6 +49,24 @@ Needs Node.js 18+ and an Apify API token (Apify Console → Settings → API & I
 
 Optional env: `RUN_TIMEOUT_SECS` (default `300`).
 
+### Docker
+
+```bash
+docker build -t us-public-records-mcp https://github.com/joshb124/us-public-records-mcp.git
+```
+
+```json
+{
+  "mcpServers": {
+    "us-public-records": {
+      "command": "docker",
+      "args": ["run", "-i", "--rm", "-e", "APIFY_TOKEN", "us-public-records-mcp"],
+      "env": { "APIFY_TOKEN": "<your Apify token>" }
+    }
+  }
+}
+```
+
 ## Use it remotely (no install)
 
 The same 9 tools are available through Apify's hosted MCP server:
