@@ -1,4 +1,6 @@
 # US Public Records Lead Tools (MCP server)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-joshb124-us-public-records-mcp-45ae4f6e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-joshb124-us-public-records-mcp-45ae4f6e)
+
 
 <!-- mcp-name: io.github.joshb124/us-public-records-mcp -->
 
